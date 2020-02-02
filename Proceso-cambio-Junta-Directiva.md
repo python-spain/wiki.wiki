@@ -30,5 +30,7 @@ TODO
 # Actualización listas de correo e emails
 
 * Traspaso acceso a las cuentas de email.
+* Cambiar el correo de OReilly.
+* Entrar en el canal de asociaciones de la PSF.
 
 # Knowledge Sharing y traspaso de know-how
