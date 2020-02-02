@@ -26,3 +26,9 @@ TODO
 * En  los  registros  de  cualquier  otro  órgano  administrativo  que  pertenezca a la Administración General del Estado, a la Admi-nistración  de  las  comunidades  autónomas,  o  a  las  entidades  que integran la Administración Local si, en este último caso, se hubiese suscrito el oportuno convenio.
 * En las oficinas de Correos y en las representaciones diplomáti-cas u oficinas consulares de España en el extranjero.
 * A través de la Sede electrónica del Ministerio del Interior.
+
+# Actualización listas de correo e emails
+
+* Traspaso acceso a las cuentas de email.
+
+# Knowledge Sharing y traspaso de know-how
