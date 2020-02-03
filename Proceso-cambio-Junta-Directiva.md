@@ -30,6 +30,8 @@ TODO
 # Actualización listas de correo e emails
 
 * Traspaso acceso a las cuentas de email.
+  * Se necesita, por cada puesto, el email personal de cada persona, para enviarle la nueva contraseña.
+  * Con esto cada persona tendrá acceso al buzón de mail donde están todos los correos de ese cargo en la Junta saliente.
 * Cambiar el correo de OReilly.
 * Entrar en el canal de asociaciones de la PSF.
 
