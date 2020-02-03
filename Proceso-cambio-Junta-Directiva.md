@@ -27,7 +27,7 @@ TODO
 * En las oficinas de Correos y en las representaciones diplomáti-cas u oficinas consulares de España en el extranjero.
 * A través de la Sede electrónica del Ministerio del Interior.
 
-# Actualización listas de correo y emails
+# Traspaso de acceso y privilegios herramientas
 
 * Traspaso acceso a las cuentas de email.
   * Se necesita, por cada puesto, el email personal de cada persona, para enviarle la nueva contraseña.
@@ -35,5 +35,6 @@ TODO
 * Cambiar el correo de OReilly.
 * Entrar en el canal de asociaciones de la PSF.
 * Traspaso de poderes cuentas Discourse (comunidad.es.python.org)
+* Traspaso de poderes en cuentas de GitHub
 
 # Knowledge Sharing y traspaso de know-how
